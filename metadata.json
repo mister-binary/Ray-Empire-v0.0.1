@@ -1,0 +1,8 @@
+{
+  "name": "Beauty Empire",
+  "description": "Luxury beauty complex and appointment management platform for hair artistry, nail atelier, makeup studio, and serene wellness treatments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
